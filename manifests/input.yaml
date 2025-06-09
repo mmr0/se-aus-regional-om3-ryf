@@ -11,16 +11,16 @@ work/INPUT/JRA55do-drof-ESMFmesh.nc:
   hashes:
     binhash: fa1322dbc0ab951527b165f8327c7b5b
     md5: 3b46260b8c14d12925cf70f82da6658e
-work/INPUT/access-om2-1deg-ESMFmesh.nc:
-  fullpath: /g/data/vk83/configurations/inputs/access-om3/share/meshes/global.1deg/2024.01.25/access-om2-1deg-ESMFmesh.nc
+work/INPUT/access-rom3-ESMFmesh.nc:
+  fullpath: /scratch/jk72/mxr581/regional_mom6_configs/se-aus-om2-forced/access-rom3-ESMFmesh.nc
   hashes:
-    binhash: aa3b7d102b4069d5a5ed9446d857f1a4
-    md5: 44e508ac57b244fc357faf5b12933bed
-work/INPUT/access-om2-1deg-nomask-ESMFmesh.nc:
-  fullpath: /g/data/vk83/configurations/inputs/access-om3/share/meshes/global.1deg/2024.01.25/access-om2-1deg-nomask-ESMFmesh.nc
+    binhash: f1f3396fb3d312b8c2f343a873c67077
+    md5: bd8e6bfe13c1cf361535e918cc62804e
+work/INPUT/access-rom3-nomask-ESMFmesh.nc:
+  fullpath: /scratch/jk72/mxr581/regional_mom6_configs/se-aus-om2-forced/access-rom3-nomask-ESMFmesh.nc
   hashes:
-    binhash: 4b1cc45032afeaf93b4894937639f5b9
-    md5: 9b7120a42b5cb587492e7c31791eb549
+    binhash: ffa8757007abd6988045300a2799bbfa
+    md5: a80d470cb8ba46bf1ba5b528954b9949
 ? work/INPUT/atmos/3hr/prra/gr/v20190429/prra_input4MIPs_atmosphericState_OMIP_MRI-JRA55-do-1-4-0_gr_195801010130-195812312230.nc
 : fullpath: /g/data/qv56/replicas/input4MIPs/CMIP6/OMIP/MRI/MRI-JRA55-do-1-4-0/atmos/3hr/prra/gr/v20190429/prra_input4MIPs_atmosphericState_OMIP_MRI-JRA55-do-1-4-0_gr_195801010130-195812312230.nc
   hashes:
@@ -3131,11 +3131,61 @@ work/INPUT/atmos/fx/sftof/gr/v20190429/sftof_input4MIPs_atmosphericState_OMIP_MR
   hashes:
     binhash: ef944d0b9c1d3150d113a082e268187e
     md5: 58539c1be00bb9584c404a014396ad40
+work/INPUT/bathymetry.nc:
+  fullpath: /scratch/jk72/mxr581/regional_mom6_configs/se-aus-om2-forced/bathymetry.nc
+  hashes:
+    binhash: 22a6514965a13584480204c75364c824
+    md5: a6ecf10ff41d3d2757b0ccf4b591693e
+work/INPUT/forcing_obc_segment_001.nc:
+  fullpath: /scratch/jk72/mxr581/regional_mom6_configs/se-aus-om2-forced/forcing_obc_segment_001.nc
+  hashes:
+    binhash: 061e186b57ca067d39a900621a73a306
+    md5: 0364b07fa9712b4e07ad7b4f0f735e5a
+work/INPUT/forcing_obc_segment_002.nc:
+  fullpath: /scratch/jk72/mxr581/regional_mom6_configs/se-aus-om2-forced/forcing_obc_segment_002.nc
+  hashes:
+    binhash: f7d31e929ba85db567caf0160920d1ad
+    md5: 64cb188d7921250942de54c9456a700b
+work/INPUT/forcing_obc_segment_003.nc:
+  fullpath: /scratch/jk72/mxr581/regional_mom6_configs/se-aus-om2-forced/forcing_obc_segment_003.nc
+  hashes:
+    binhash: 3b3f432df44f7a5b17994308a1ef5b1c
+    md5: 6155a4a0843e3b571599bac0ce3dd99d
+work/INPUT/forcing_obc_segment_004.nc:
+  fullpath: /scratch/jk72/mxr581/regional_mom6_configs/se-aus-om2-forced/forcing_obc_segment_004.nc
+  hashes:
+    binhash: 772b2c8f53715e8b00ad0e93b1e7a5c7
+    md5: d0182322597580adfda844b4c1eb9278
+work/INPUT/grid_spec.nc:
+  fullpath: /scratch/jk72/mxr581/regional_mom6_configs/se-aus-om2-forced/grid_spec.nc
+  hashes:
+    binhash: 5583c23d110154b9276a2c33ca1519a1
+    md5: 0928b247ce620efcb5c355e967f2c22b
+work/INPUT/hgrid.nc:
+  fullpath: /scratch/jk72/mxr581/regional_mom6_configs/se-aus-om2-forced/hgrid.nc
+  hashes:
+    binhash: b159591f67e2f2e50f5767e3453195ed
+    md5: 4c1df1cad3eac9e6c1e6bd6a9edd1190
 work/INPUT/iced.1900-01-01-10800.nc:
   fullpath: /g/data/vk83/configurations/inputs/access-om3/cice/initial_conditions/global.1deg/2023.07.28/iced.1900-01-01-10800.nc
   hashes:
     binhash: 414174d244807698f8c919f763d3d51d
     md5: 87c012d60c58c65bb56caa98779e5e51
+work/INPUT/init_eta.nc:
+  fullpath: /scratch/jk72/mxr581/regional_mom6_configs/se-aus-om2-forced/init_eta.nc
+  hashes:
+    binhash: d83332b3850c15f2b5e1c3f8761d4e51
+    md5: b184a6564c9e5620d74a0b5014bacde3
+work/INPUT/init_tracers.nc:
+  fullpath: /scratch/jk72/mxr581/regional_mom6_configs/se-aus-om2-forced/init_tracers.nc
+  hashes:
+    binhash: 2868d5a61cf985371618d4c49f4ee982
+    md5: 56c3c07471854569848f732bccbbb4f4
+work/INPUT/init_vel.nc:
+  fullpath: /scratch/jk72/mxr581/regional_mom6_configs/se-aus-om2-forced/init_vel.nc
+  hashes:
+    binhash: c2b3581cae80addf2b7f9aea26baaaec
+    md5: d057c98815ffddda7e3f4e815090d5ba
 work/INPUT/kmt.nc:
   fullpath: /g/data/vk83/configurations/inputs/access-om3/cice/grids/global.1deg/2024.05.14/kmt.nc
   hashes:
@@ -3761,6 +3811,11 @@ work/INPUT/land/day/friver/gr/v20190429/friver_input4MIPs_atmosphericState_OMIP_
   hashes:
     binhash: b695aa7c1603eec26fe93674bf2ccfe5
     md5: 7d09d06ec59b71f0dffe288f7507b06d
+work/INPUT/land_mask.nc:
+  fullpath: /scratch/jk72/mxr581/regional_mom6_configs/se-aus-om2-forced/land_mask.nc
+  hashes:
+    binhash: 422422fb4937038c0307164f32fba796
+    md5: fe1c9147be16a9823a64b63210ec7fed
 work/INPUT/ocean/day/tos/gn/v20190429/tos_input4MIPs_atmosphericState_OMIP_MRI-JRA55-do-1-4-0_gn_19580101-19581231.nc:
   fullpath: /g/data/qv56/replicas/input4MIPs/CMIP6/OMIP/MRI/MRI-JRA55-do-1-4-0/ocean/day/tos/gn/v20190429/tos_input4MIPs_atmosphericState_OMIP_MRI-JRA55-do-1-4-0_gn_19580101-19581231.nc
   hashes:
@@ -4091,21 +4146,11 @@ work/INPUT/ocean/yrC/vos/gr/v20190429/vos_input4MIPs_atmosphericState_OMIP_MRI-J
   hashes:
     binhash: 285b9561db14aa78236c5a6a96ebc681
     md5: 017073d6e701f3df36729bc428ceffa1
-work/INPUT/ocean_hgrid.nc:
-  fullpath: /g/data/vk83/configurations/inputs/access-om3/mom/grids/mosaic/global.1deg/2020.05.30/ocean_hgrid.nc
+work/INPUT/ocean_mosaic.nc:
+  fullpath: /scratch/jk72/mxr581/regional_mom6_configs/se-aus-om2-forced/ocean_mosaic.nc
   hashes:
-    binhash: 3526d89ffb639455c6a1218f5139d5b2
-    md5: 51f58be0f4ea6da2cb438a893f95c689
-work/INPUT/ocean_temp_salt.res.nc:
-  fullpath: /g/data/vk83/configurations/inputs/access-om3/mom/initial_conditions/global.1deg/2020.10.22/ocean_temp_salt.res.nc
-  hashes:
-    binhash: efb5e5e124648f2d59d4cd56b6e9a023
-    md5: c5f7e60b5427a4442f111adc65a2d067
-work/INPUT/ocean_vgrid.nc:
-  fullpath: /g/data/vk83/prerelease/configurations/inputs/access-om3/mom/grids/vertical/share/2025.03.12/ocean_vgrid.nc
-  hashes:
-    binhash: 9c1f82b7ea91a8647c8857c02676a7a5
-    md5: 66f71f2b24bd00b1c220787505e0106e
+    binhash: 59c43cc1aa4ad291e18e9b21415af233
+    md5: 258cd57436fdf63d1d45e6b3ac7b9264
 work/INPUT/salt_sfc_restore.nc:
   fullpath: /g/data/vk83/configurations/inputs/access-om3/mom/surface_salt_restoring/global.1deg/2020.05.30/salt_sfc_restore.nc
   hashes:
@@ -4736,3 +4781,8 @@ work/INPUT/topog.nc:
   hashes:
     binhash: 101cb5069e11e9f3196a5a6804fa0780
     md5: 4e13d88001b646f3cf4f1c3b8db59f91
+work/INPUT/vcoord.nc:
+  fullpath: /scratch/jk72/mxr581/regional_mom6_configs/se-aus-om2-forced/vcoord.nc
+  hashes:
+    binhash: 003ce8f12416c91a0bfd7bfcb2097651
+    md5: 72859c458168947a9706b04de857d268

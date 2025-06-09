@@ -9,44 +9,58 @@
 # shortpath: /scratch/v45
 
 queue: normal
-ncpus: 240
+ncpus: 144
 jobfs: 10GB
-mem: 960GB
+mem: 550GB
 
 walltime: 02:00:00
-jobname: 1deg_jra55do_iaf
+jobname: se-aus
 
 model: access-om3
 
-exe: access-om3-MOM6-CICE6
+exe: access-om3-MOM6
 input:
-    - /g/data/vk83/configurations/inputs/access-om3/share/meshes/global.1deg/2024.01.25/access-om2-1deg-ESMFmesh.nc
-    - /g/data/vk83/configurations/inputs/access-om3/share/meshes/global.1deg/2024.01.25/access-om2-1deg-nomask-ESMFmesh.nc
+        #    - /g/data/vk83/configurations/inputs/access-om3/share/meshes/global.1deg/2024.01.25/access-om2-1deg-ESMFmesh.nc
+        #    - /g/data/vk83/configurations/inputs/access-om3/share/meshes/global.1deg/2024.01.25/access-om2-1deg-nomask-ESMFmesh.nc
     - /g/data/vk83/configurations/inputs/access-om3/share/meshes/share/2024.09.16/JRA55do-datm-ESMFmesh.nc
     - /g/data/vk83/configurations/inputs/access-om3/share/meshes/share/2024.09.16/JRA55do-drof-ESMFmesh.nc
     - /g/data/vk83/configurations/inputs/access-om3/share/grids/global.1deg/2020.10.22/topog.nc
-    - /g/data/vk83/configurations/inputs/access-om3/mom/grids/mosaic/global.1deg/2020.05.30/ocean_hgrid.nc
-    - /g/data/vk83/prerelease/configurations/inputs/access-om3/mom/grids/vertical/share/2025.03.12/ocean_vgrid.nc
-    - /g/data/vk83/configurations/inputs/access-om3/mom/initial_conditions/global.1deg/2020.10.22/ocean_temp_salt.res.nc
+      #    - /g/data/vk83/configurations/inputs/access-om3/mom/grids/mosaic/global.1deg/2020.05.30/ocean_hgrid.nc
+      #    - /g/data/vk83/prerelease/configurations/inputs/access-om3/mom/grids/vertical/share/2025.03.12/ocean_vgrid.nc
+      #    - /g/data/vk83/configurations/inputs/access-om3/mom/initial_conditions/global.1deg/2020.10.22/ocean_temp_salt.res.nc
     - /g/data/vk83/configurations/inputs/access-om3/mom/surface_salt_restoring/global.1deg/2020.05.30/salt_sfc_restore.nc
     - /g/data/vk83/configurations/inputs/access-om3/cice/grids/global.1deg/2024.05.14/kmt.nc
     - /g/data/vk83/configurations/inputs/access-om3/cice/initial_conditions/global.1deg/2023.07.28/iced.1900-01-01-10800.nc
     - /g/data/qv56/replicas/input4MIPs/CMIP6/OMIP/MRI/MRI-JRA55-do-1-4-0
- 
+    - /scratch/jk72/mxr581/regional_mom6_configs/se-aus-om2-forced/hgrid.nc
+    - /scratch/jk72/mxr581/regional_mom6_configs/se-aus-om2-forced/vcoord.nc
+    - /scratch/jk72/mxr581/regional_mom6_configs/se-aus-om2-forced/bathymetry.nc
+    - /scratch/jk72/mxr581/regional_mom6_configs/se-aus-om2-forced/init_tracers.nc
+    - /scratch/jk72/mxr581/regional_mom6_configs/se-aus-om2-forced/init_eta.nc
+    - /scratch/jk72/mxr581/regional_mom6_configs/se-aus-om2-forced/init_vel.nc
+    - /scratch/jk72/mxr581/regional_mom6_configs/se-aus-om2-forced/forcing_obc_segment_001.nc
+    - /scratch/jk72/mxr581/regional_mom6_configs/se-aus-om2-forced/forcing_obc_segment_002.nc
+    - /scratch/jk72/mxr581/regional_mom6_configs/se-aus-om2-forced/forcing_obc_segment_003.nc
+    - /scratch/jk72/mxr581/regional_mom6_configs/se-aus-om2-forced/forcing_obc_segment_004.nc
+    - /scratch/jk72/mxr581/regional_mom6_configs/se-aus-om2-forced/grid_spec.nc
+    - /scratch/jk72/mxr581/regional_mom6_configs/se-aus-om2-forced/ocean_mosaic.nc
+    - /scratch/jk72/mxr581/regional_mom6_configs/se-aus-om2-forced/access-rom3-ESMFmesh.nc
+    - /scratch/jk72/mxr581/regional_mom6_configs/se-aus-om2-forced/access-rom3-nomask-ESMFmesh.nc
+    - /scratch/jk72/mxr581/regional_mom6_configs/se-aus-om2-forced/land_mask.nc 
 collate: false
-runlog: false
+runlog: true
 metadata: 
     enable: false
 
-userscripts:
-    setup: /usr/bin/bash /g/data/vk83/apps/om3-scripts/payu_config/setup.sh
-    archive: /usr/bin/bash /g/data/vk83/apps/om3-scripts/payu_config/archive.sh
+    #userscripts:
+    #    setup: /usr/bin/bash /g/data/vk83/apps/om3-scripts/payu_config/setup.sh
+    #    archive: /usr/bin/bash /g/data/vk83/apps/om3-scripts/payu_config/archive.sh
 
 modules:
     use:
         - /g/data/vk83/modules
     load:
-        - access-om3/2025.01.2
+        - access-om3/2025.01.0
         - nco/5.0.5
 
 payu_minimum_version: 1.1.6
