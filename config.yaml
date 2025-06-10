@@ -9,12 +9,12 @@
 # shortpath: /scratch/v45
 
 queue: normal
-ncpus: 144
+ncpus: 480
 jobfs: 10GB
-mem: 550GB
+mem: 1000GB
 
-walltime: 010:00:00
-jobname: se-aus
+walltime: 03:00:00
+jobname: se-aus-480
 
 model: access-om3
 
@@ -32,21 +32,21 @@ input:
     - /g/data/vk83/configurations/inputs/access-om3/cice/grids/global.1deg/2024.05.14/kmt.nc
     - /g/data/vk83/configurations/inputs/access-om3/cice/initial_conditions/global.1deg/2023.07.28/iced.1900-01-01-10800.nc
     - /g/data/qv56/replicas/input4MIPs/CMIP6/OMIP/MRI/MRI-JRA55-do-1-4-0
-    - /scratch/jk72/mxr581/regional_mom6_configs/se-aus-om2-forced/hgrid.nc
-    - /scratch/jk72/mxr581/regional_mom6_configs/se-aus-om2-forced/vcoord.nc
-    - /scratch/jk72/mxr581/regional_mom6_configs/se-aus-om2-forced/bathymetry.nc
-    - /scratch/jk72/mxr581/regional_mom6_configs/se-aus-om2-forced/init_tracers.nc
-    - /scratch/jk72/mxr581/regional_mom6_configs/se-aus-om2-forced/init_eta.nc
-    - /scratch/jk72/mxr581/regional_mom6_configs/se-aus-om2-forced/init_vel.nc
-    - /scratch/jk72/mxr581/regional_mom6_configs/se-aus-om2-forced/forcing_obc_segment_001.nc
-    - /scratch/jk72/mxr581/regional_mom6_configs/se-aus-om2-forced/forcing_obc_segment_002.nc
-    - /scratch/jk72/mxr581/regional_mom6_configs/se-aus-om2-forced/forcing_obc_segment_003.nc
-    - /scratch/jk72/mxr581/regional_mom6_configs/se-aus-om2-forced/forcing_obc_segment_004.nc
-    - /scratch/jk72/mxr581/regional_mom6_configs/se-aus-om2-forced/grid_spec.nc
-    - /scratch/jk72/mxr581/regional_mom6_configs/se-aus-om2-forced/ocean_mosaic.nc
-    - /scratch/jk72/mxr581/regional_mom6_configs/se-aus-om2-forced/access-rom3-ESMFmesh.nc
-    - /scratch/jk72/mxr581/regional_mom6_configs/se-aus-om2-forced/access-rom3-nomask-ESMFmesh.nc
-    - /scratch/jk72/mxr581/regional_mom6_configs/se-aus-om2-forced/land_mask.nc 
+    - /scratch/jk72/mxr581/regional_mom6_configs/se-aus-om2-forced-480/hgrid.nc
+    - /scratch/jk72/mxr581/regional_mom6_configs/se-aus-om2-forced-480/vcoord.nc
+    - /scratch/jk72/mxr581/regional_mom6_configs/se-aus-om2-forced-480/bathymetry.nc
+    - /scratch/jk72/mxr581/regional_mom6_configs/se-aus-om2-forced-480/init_tracers.nc
+    - /scratch/jk72/mxr581/regional_mom6_configs/se-aus-om2-forced-480/init_eta.nc
+    - /scratch/jk72/mxr581/regional_mom6_configs/se-aus-om2-forced-480/init_vel.nc
+    - /scratch/jk72/mxr581/regional_mom6_configs/se-aus-om2-forced-480/forcing_obc_segment_001.nc
+    - /scratch/jk72/mxr581/regional_mom6_configs/se-aus-om2-forced-480/forcing_obc_segment_002.nc
+    - /scratch/jk72/mxr581/regional_mom6_configs/se-aus-om2-forced-480/forcing_obc_segment_003.nc
+    - /scratch/jk72/mxr581/regional_mom6_configs/se-aus-om2-forced-480/forcing_obc_segment_004.nc
+    - /scratch/jk72/mxr581/regional_mom6_configs/se-aus-om2-forced-480/grid_spec.nc
+    - /scratch/jk72/mxr581/regional_mom6_configs/se-aus-om2-forced-480/ocean_mosaic.nc
+    - /scratch/jk72/mxr581/regional_mom6_configs/se-aus-om2-forced-480/access-rom3-ESMFmesh.nc
+    - /scratch/jk72/mxr581/regional_mom6_configs/se-aus-om2-forced-480/access-rom3-nomask-ESMFmesh.nc
+    - /scratch/jk72/mxr581/regional_mom6_configs/se-aus-om2-forced-480/land_mask.nc 
 collate: false
 runlog: true
 metadata: 
