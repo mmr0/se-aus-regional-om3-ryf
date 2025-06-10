@@ -13,7 +13,7 @@ ncpus: 144
 jobfs: 10GB
 mem: 550GB
 
-walltime: 02:00:00
+walltime: 010:00:00
 jobname: se-aus
 
 model: access-om3
