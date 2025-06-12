@@ -1,3 +1,63 @@
 format: yamanifest
 version: 1.0
---- {}
+---
+work/access-om3.cpl.r.2012-04-02-00000.nc:
+  fullpath: /scratch/fy29/mxr581/access-om3/archive/se-aus-om2-forced-480/restart000/access-om3.cpl.r.2012-04-02-00000.nc
+  hashes:
+    binhash: 1dae3b93253adc0023a9e66b20150c7a
+    md5: 5ccb7c6b99ea30af068b9ad866e197ac
+work/access-om3.datm.r.2012-04-02-00000.nc:
+  fullpath: /scratch/fy29/mxr581/access-om3/archive/se-aus-om2-forced-480/restart000/access-om3.datm.r.2012-04-02-00000.nc
+  hashes:
+    binhash: 50b74ea66c25e6d62dcde8405fa8c1d5
+    md5: e8d1f3905bd1fa3004b2a6410ce51e12
+work/access-om3.drof.r.2012-04-02-00000.nc:
+  fullpath: /scratch/fy29/mxr581/access-om3/archive/se-aus-om2-forced-480/restart000/access-om3.drof.r.2012-04-02-00000.nc
+  hashes:
+    binhash: 5f0db1bf79dfe7c56421ac430ad23969
+    md5: d14cd70dc61910ae3b75e389a2198150
+work/access-om3.mom6.r.2012-04-02-00000.nc:
+  fullpath: /scratch/fy29/mxr581/access-om3/archive/se-aus-om2-forced-480/restart000/access-om3.mom6.r.2012-04-02-00000.nc
+  hashes:
+    binhash: adb60502f30019980d98b7adc63ae4f6
+    md5: 0bd0b82e2c0fab9a471711336397ced4
+work/access-om3.mom6.r.2012-04-02-00000_1.nc:
+  fullpath: /scratch/fy29/mxr581/access-om3/archive/se-aus-om2-forced-480/restart000/access-om3.mom6.r.2012-04-02-00000_1.nc
+  hashes:
+    binhash: bd02c596504b7013d457455287fec98c
+    md5: 67232ee0e32530ad62179e76227046bb
+work/access-om3.mom6.r.2012-04-02-00000_2.nc:
+  fullpath: /scratch/fy29/mxr581/access-om3/archive/se-aus-om2-forced-480/restart000/access-om3.mom6.r.2012-04-02-00000_2.nc
+  hashes:
+    binhash: 1e2ffec36f1ae8b9464adff0755b4c89
+    md5: e56d8e1e55d2388d803870c10132194c
+work/access-om3.mom6.r.2012-04-02-00000_3.nc:
+  fullpath: /scratch/fy29/mxr581/access-om3/archive/se-aus-om2-forced-480/restart000/access-om3.mom6.r.2012-04-02-00000_3.nc
+  hashes:
+    binhash: d5936ae64778dd78bff1cafe6244d49c
+    md5: 55519cff99f376c35c606c39414f83ae
+work/access-om3.mom6.r.2012-04-02-00000_4.nc:
+  fullpath: /scratch/fy29/mxr581/access-om3/archive/se-aus-om2-forced-480/restart000/access-om3.mom6.r.2012-04-02-00000_4.nc
+  hashes:
+    binhash: aa03dd73f2a3da552d87b6b57d8e2db6
+    md5: 1eba4e003d78daeb724717473533def4
+work/rpointer.atm:
+  fullpath: /scratch/fy29/mxr581/access-om3/archive/se-aus-om2-forced-480/restart000/rpointer.atm
+  hashes:
+    binhash: 4e0661229489d0a4bf0d82036aec0ff1
+    md5: d19bf53626588b10ddaa0a7e77038626
+work/rpointer.cpl:
+  fullpath: /scratch/fy29/mxr581/access-om3/archive/se-aus-om2-forced-480/restart000/rpointer.cpl
+  hashes:
+    binhash: 79d3efeafeefe3b348ea13be75ce2433
+    md5: aa5a643f67b4e8eb9b6b842d8bbe5319
+work/rpointer.ocn:
+  fullpath: /scratch/fy29/mxr581/access-om3/archive/se-aus-om2-forced-480/restart000/rpointer.ocn
+  hashes:
+    binhash: 48974938dead573fd3e57eec654e2825
+    md5: 082934ef4dbd8c0303be8c2c94b5a9ed
+work/rpointer.rof:
+  fullpath: /scratch/fy29/mxr581/access-om3/archive/se-aus-om2-forced-480/restart000/rpointer.rof
+  hashes:
+    binhash: 9ca33c6e935e2b616ac5801ef42469fc
+    md5: d9270c98bcb5585dee534712bc268414
