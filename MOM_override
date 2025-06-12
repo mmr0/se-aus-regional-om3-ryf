@@ -1,5 +1,5 @@
-#override DT=100
-#override DT_THERM=600
+#override DT=180
+#override DT_THERM=900
 ! === Added with regional-mom6 ===
 #override MINIMUM_DEPTH = 4.0 !None
 #override NK = 100 !None
