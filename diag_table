@@ -1,7 +1,7 @@
 sots
 1990 1 1 0 0 0
-"surface",               6, "hours",   1, "hours", "time"
-"ocean_weekly_3d",       1, "days",    1, "days", "time"
+"surface",               4, "hours",   1, "hours", "time"
+"ocean_weekly_3d",       7, "days",    1, "days", "time"
 "ocean_static",         -1, "months",  1, "days", "time" # ocean_static is a protected name. Do not change this line.
 
 # Ocean grid-cell volume
