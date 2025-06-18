@@ -11,7 +11,7 @@ shortpath: /scratch/fy29
 queue: normal
 ncpus: 720
 jobfs: 10GB
-mem: 700GB
+mem: 1200GB
 
 walltime: 02:00:00
 jobname: se-aus-long
