@@ -10,8 +10,8 @@
   iradsw = 1
   model_maskfile = "./INPUT/access-rom3-nomask-ESMFmesh.nc"
   model_meshfile = "./INPUT/access-rom3-nomask-ESMFmesh.nc"
-  nx_global = 1000
-  ny_global = 1256
+  nx_global = 864
+  ny_global = 1202
   restfilm = "null"
   skip_restart_read = .false.
 /

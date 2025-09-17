@@ -1,8 +1,8 @@
-#override DT=180
-#override DT_THERM=900
+#override DT=300
+#override DT_THERM=1500
 ! === Added with regional-mom6 ===
 #override MINIMUM_DEPTH = 4.0 !None
-#override NK = 100 !None
+#override NK = 75 !None
 #override OBC_NUMBER_OF_SEGMENTS = 4 !None
 #override OBC_FREESLIP_VORTICITY = False !None
 #override OBC_FREESLIP_STRAIN = False !None

@@ -244,8 +244,8 @@ MED_attributes::
      mapuv_with_cart3d = .true.
      ocn2atm_map = unset
      ocn2wav_smapname = unset
-     ocn_nx = 1000
-     ocn_ny = 1256
+     ocn_nx = 864
+     ocn_ny = 1202
      ocn_surface_flux_scheme = 0
      rof2lnd_map = unset
      rof2ocn_fmapname = unset
@@ -269,13 +269,13 @@ CLOCK_attributes::
      lnd_cpl_dt = 99999 #not used
      ocn_cpl_dt = 3600 #ignored (coupling timestep set by nuopc.runseq) unless stop_option is nsteps
      restart_n = 3
-     restart_option = nmonths
+     restart_option = ndays
      restart_ymd = -999
      rof_cpl_dt = 99999 #not used
      start_tod = 0
-     start_ymd = 20120101
+     start_ymd = 21700101
      stop_n = 3
-     stop_option = nmonths
+     stop_option = ndays
      stop_tod = 0
      stop_ymd = -999
      tprof_n = -999
