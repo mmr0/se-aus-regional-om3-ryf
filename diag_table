@@ -68,16 +68,16 @@ ACCESS-OM3
 # daily 3d fields on z
 
 "access-om3.mom6.3d.region.temp.z.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
-"ocean_model_z", "temp", "temp", "access-om3.mom6.3d.region.temp.z.1day.mean.%4yr", "all", "average", "-48.0 -45.5 141.0 146.0 -1 -1", 2
+"ocean_model_z", "temp", "temp", "access-om3.mom6.3d.region.temp.z.1day.mean.%4yr", "all", "average", "141.0 146.0 -48.0 -45.5 -1 -1", 2
 
 "access-om3.mom6.3d.region.salt.z.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
-"ocean_model_z", "salt", "salt", "access-om3.mom6.3d.region.salt.z.1day.mean.%4yr", "all", "average", "-48.0 -45.5 141.0 146.0 -1 -1", 2
+"ocean_model_z", "salt", "salt", "access-om3.mom6.3d.region.salt.z.1day.mean.%4yr", "all", "average", "141.0 146.0 -48.0 -45.5 -1 -1", 2
 
 "access-om3.mom6.3d.region.uo.z.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
-"ocean_model_z", "uo", "uo", "access-om3.mom6.3d.region.uo.z.1day.mean.%4yr", "all", "average", "-48.0 -45.5 141.0 146.0 -1 -1", 2
+"ocean_model_z", "uo", "uo", "access-om3.mom6.3d.region.uo.z.1day.mean.%4yr", "all", "average", "141.0 146.0 -48.0 -45.5 -1 -1", 2
 
 "access-om3.mom6.3d.region.vo.z.1day.mean.%4yr", 1, "days", 1, "days", "time", 1, "years"
-"ocean_model_z", "vo", "vo", "access-om3.mom6.3d.region.vo.z.1day.mean.%4yr", "all", "average", "-48.0 -45.5 141.0 146.0 -1 -1", 2
+"ocean_model_z", "vo", "vo", "access-om3.mom6.3d.region.vo.z.1day.mean.%4yr", "all", "average", "141.0 146.0 -48.0 -45.5 -1 -1", 2
 
 
 # monthly 2d fields
