@@ -8,7 +8,7 @@ project: jk72
 # (you may need to add the corresponding PBS -l storage flag in sync_data.sh)
 shortpath: /scratch/jk72
 
-queue: normal
+queue: express
 ncpus: 720
 jobfs: 10GB
 mem: 1200GB
